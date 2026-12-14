@@ -31,6 +31,7 @@ Proyek Ujian Akhir Semester (UAS) Mata Kuliah **Kecerdasan Bisnis (IF-A)**, Prog
 
 ## Ringkasan Proyek
 
+Link dataset:https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce 
 Notebook [`source_code/Source_Code_UAS_BI_Olist.ipynb`](source_code/Source_Code_UAS_BI_Olist.ipynb) dijalankan dari atas ke bawah (*Run All*) untuk menghasilkan seluruh tabel, metrik, dan visualisasi pada laporan:
 
 1. **Pemuatan Data & Profiling:** Profiling delapan tabel dataset Olist (jumlah baris, kolom, dan *missing values*).
